@@ -79,6 +79,8 @@ def test_demo_gera_dias_e_e_deterministica():
 def test_alerta_sem_credenciais_nao_envia(monkeypatch):
     monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
     monkeypatch.delenv("TELEGRAM_CHAT_ID", raising=False)
+    monkeypatch.delenv("CALLMEBOT_PHONE", raising=False)
+    monkeypatch.delenv("CALLMEBOT_APIKEY", raising=False)
     assert enviar_alertas([{"alerta": True}]) == 0
 
 
@@ -106,3 +108,16 @@ def test_adaptador_jsonld_fallback_css():
     assert ad.extrair_preco(_fx("jsonld_graph.html"), prod) == 160.96
     with pytest.raises(ErroColeta):
         ad.extrair_preco(_fx("sem_jsonld.html"), {"url": "https://x/", "seletor_preco": ""})
+
+
+def test_resumo_whatsapp_agrupa_quedas(monkeypatch):
+    from monitor import alertas
+    enviados = []
+    monkeypatch.setenv("CALLMEBOT_PHONE", "+5500000000000")
+    monkeypatch.setenv("CALLMEBOT_APIKEY", "teste")
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    monkeypatch.setattr(alertas, "_enviar_whatsapp", lambda t: enviados.append(t) or True)
+    item = {"alerta": True, "nome": "A", "loja": "L", "moeda": "BRL", "preco_anterior": 10.0,
+            "preco_atual": 8.0, "variacao_pct": -20.0, "url": "http://x"}
+    assert alertas.enviar_alertas([item, {**item, "nome": "B"}]) == 2
+    assert len(enviados) == 1 and "2 queda(s)" in enviados[0]

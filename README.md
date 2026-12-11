@@ -1,6 +1,6 @@
 # Radar de Preços
 
-Todo dia um robô visita os sites dos seus concorrentes, registra os preços e avisa no Telegram quando alguém baixa o preço, sem planilha e sem conferir loja por loja.
+Todo dia um robô visita os sites dos seus concorrentes, registra os preços e avisa no WhatsApp ou no Telegram quando alguém baixa o preço, sem planilha e sem conferir loja por loja.
 
 **Painel ao vivo:** https://gasouma.github.io/radar-de-precos/
 
@@ -21,13 +21,13 @@ flowchart LR
     B --> C["data/historico.csv"]
     C --> D["docs/data/precos.json"]
     D --> E["Painel no GitHub Pages"]
-    B -. queda acima do limite .-> F["Alerta no Telegram"]
+    B -. queda acima do limite .-> F["Alerta no WhatsApp / Telegram"]
 ```
 
 1. O GitHub Actions executa o coletor todos os dias às 12:00 UTC (9h em Brasília). Também dá para disparar na mão, pela aba Actions.
 2. O coletor consulta o `robots.txt` de cada site, abre a página do produto e extrai o preço.
 3. O preço entra no histórico (`data/historico.csv`) e o coletor gera o `docs/data/precos.json`.
-4. O painel em `docs/` lê esse JSON. Se a queda passou do limite, sai uma mensagem no Telegram.
+4. O painel em `docs/` lê esse JSON. Se a queda passou do limite, sai uma mensagem no WhatsApp e/ou no Telegram.
 5. O próprio workflow grava os dados novos no repositório, só quando algo mudou.
 
 ## Custo de operação
@@ -91,6 +91,16 @@ Tudo fica em `config/produtos.json`. Para monitorar um produto novo, acrescente 
 
 Outros ajustes no bloco `config`: `atraso_segundos` (pausa entre requisições, mínimo de 2 s), `timeout_segundos` e `user_agent`.
 
+## Alertas no WhatsApp
+
+O envio usa o [CallMeBot](https://www.callmebot.com/blog/free-api-whatsapp-messages/), gratuito para uso pessoal.
+
+1. Siga a página do CallMeBot: salve o número do bot nos contatos e envie a mensagem de ativação pelo WhatsApp. O bot responde com a sua **apikey**.
+2. Cadastre os secrets em Settings > Secrets and variables > Actions: `CALLMEBOT_PHONE` (seu número com DDI, ex.: `+5511999999999`) e `CALLMEBOT_APIKEY`.
+3. Rode Actions > **Testar alerta** > Run workflow para receber uma mensagem de teste.
+
+Para clientes, a versão de produção usa a API oficial do WhatsApp (Meta Cloud API).
+
 ## Alertas no Telegram
 
 1. No Telegram, abra uma conversa com o **@BotFather**, envie `/newbot` e siga as perguntas. Ele devolve o **token** do bot.
@@ -144,7 +154,7 @@ monitor-precos/
 │   ├── __main__.py                # ponto de entrada
 │   ├── coleta.py                  # robots.txt, extração de preço
 │   ├── adaptadores.py             # como a página é obtida
-│   ├── alertas.py                 # envio ao Telegram
+│   ├── alertas.py                 # envio ao WhatsApp (CallMeBot) e ao Telegram
 │   ├── historico.py               # leitura e gravação do CSV
 │   ├── relatorio.py               # geração do precos.json
 │   ├── precos.py                  # conversão de texto em preço

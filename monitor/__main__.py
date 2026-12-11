@@ -8,7 +8,7 @@ import logging
 import sys
 
 from . import historico
-from .alertas import enviar_alertas
+from .alertas import canais_configurados, enviar_alertas, enviar_texto
 from .coleta import Robots, coletar, criar_adaptadores
 from .config import ARQ_HISTORICO, ARQ_JSON, carregar_config
 from .demo import gerar_historico
@@ -42,8 +42,19 @@ def main(argv: list[str] | None = None) -> int:
                     help="gera N dias de histórico SIMULADO a partir do preço real (não envia alertas)")
     ap.add_argument("--verificar-robots", action="store_true",
                     help="só confere o robots.txt de cada URL e grava data/robots_check.json")
+    ap.add_argument("--testar-alerta", action="store_true",
+                    help="só envia uma mensagem de teste para os canais configurados (WhatsApp/Telegram)")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+
+    if args.testar_alerta:
+        canais = canais_configurados()
+        if not canais:
+            logging.error("Nenhum canal configurado (CALLMEBOT_PHONE/CALLMEBOT_APIKEY ou TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID).")
+            return 1
+        ok = enviar_texto("Radar de Preços: alertas configurados. Você vai receber uma mensagem aqui quando um preço cair acima do limite.")
+        logging.info("Teste enviado para %d de %d canal(is): %s", ok, len(canais), ", ".join(canais))
+        return 0 if ok == len(canais) else 1
 
     cfg, produtos = carregar_config()
     if args.verificar_robots:

@@ -4,7 +4,7 @@ Todo dia um robô visita os sites dos seus concorrentes, registra os preços e a
 
 **Painel ao vivo:** https://gasouma.github.io/radar-de-precos/
 
-![Painel do Radar de Preços](docs/assets/preview.png)
+![Demonstração do Radar de Preços](docs/assets/demo.gif)
 
 ## O que ele faz
 

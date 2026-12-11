@@ -149,8 +149,12 @@ function renderGrafico(d) {
   $("#grafico").innerHTML = `<svg viewBox="0 0 ${W} ${H}">
     ${ticks.map((t) => `<line class="eixo" x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}"/>
       <text class="rotulo" x="${m.l - 10}" y="${Y(t) + 4}" text-anchor="end">${fmtMoeda(t, p.moeda)}</text>`).join("")}
-    ${h.map((x, i) => i % passo === 0 || i === h.length - 1
-      ? `<text class="rotulo" x="${X(i)}" y="${H - 10}" text-anchor="middle">${fmtData(x.data)}</text>` : "").join("")}
+    ${(() => { const vistos = new Set(); return h.map((x, i) => {
+      const r = fmtData(x.data);
+      if (!(i % passo === 0 || i === h.length - 1) || vistos.has(r)) return "";
+      vistos.add(r);
+      return `<text class="rotulo" x="${X(i)}" y="${H - 10}" text-anchor="middle">${r}</text>`;
+    }).join(""); })()}
     <line class="guia" x1="${m.l}" x2="${W - m.r}" y1="${Y(media)}" y2="${Y(media)}"/>
     <text class="rotulo" x="${W - m.r}" y="${Y(media) - 6}" text-anchor="end">média</text>
     <path class="area" d="${area}"/><path class="linha" d="${linha}"/>

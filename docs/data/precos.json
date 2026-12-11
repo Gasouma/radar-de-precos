@@ -1,16 +1,13 @@
 {
-  "gerado_em": "2026-12-11T20:23:39+00:00",
+  "gerado_em": "2026-12-11T21:02:14+00:00",
   "simulado": true,
   "historico_simulado_ate": "2026-12-10T12:00:00+00:00",
   "resumo": {
     "total_produtos": 12,
-    "quedas_no_dia": 3,
-    "maior_queda_pct": 1.85,
-    "economia_potencial": 3.64,
-    "economia_potencial_por_moeda": {
-      "GBP": 0.2,
-      "BRL": 3.44
-    }
+    "quedas_no_dia": 0,
+    "maior_queda_pct": 0.0,
+    "economia_potencial": 0,
+    "economia_potencial_por_moeda": {}
   },
   "produtos": [
     {
@@ -20,11 +17,11 @@
       "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
       "moeda": "GBP",
       "preco_atual": 51.77,
-      "preco_anterior": 46.6,
-      "variacao_pct": 11.09,
+      "preco_anterior": 51.77,
+      "variacao_pct": 0.0,
       "minimo": 43.85,
       "maximo": 51.77,
-      "media": 46.25,
+      "media": 46.42,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -149,6 +146,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 51.77
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 51.77
         }
       ],
       "alerta": false,
@@ -161,11 +162,11 @@
       "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
       "moeda": "GBP",
       "preco_atual": 53.74,
-      "preco_anterior": 53.94,
-      "variacao_pct": -0.37,
+      "preco_anterior": 53.74,
+      "variacao_pct": 0.0,
       "minimo": 49.93,
       "maximo": 57.67,
-      "media": 53.64,
+      "media": 53.65,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -290,6 +291,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 53.74
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 53.74
         }
       ],
       "alerta": false,
@@ -302,11 +307,11 @@
       "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
       "moeda": "GBP",
       "preco_atual": 50.1,
-      "preco_anterior": 47.67,
-      "variacao_pct": 5.1,
+      "preco_anterior": 50.1,
+      "variacao_pct": 0.0,
       "minimo": 45.18,
       "maximo": 50.25,
-      "media": 47.44,
+      "media": 47.52,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -431,6 +436,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 50.1
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 50.1
         }
       ],
       "alerta": false,
@@ -443,11 +452,11 @@
       "url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html",
       "moeda": "GBP",
       "preco_atual": 47.82,
-      "preco_anterior": 47.67,
-      "variacao_pct": 0.31,
+      "preco_anterior": 47.82,
+      "variacao_pct": 0.0,
       "minimo": 47.52,
       "maximo": 56.92,
-      "media": 54.85,
+      "media": 54.63,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -572,6 +581,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 47.82
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 47.82
         }
       ],
       "alerta": false,
@@ -584,11 +597,11 @@
       "url": "https://webscraper.io/test-sites/e-commerce/static/product/31",
       "moeda": "USD",
       "preco_atual": 416.99,
-      "preco_anterior": 375.44,
-      "variacao_pct": 11.07,
+      "preco_anterior": 416.99,
+      "variacao_pct": 0.0,
       "minimo": 374.3,
       "maximo": 535.16,
-      "media": 458.21,
+      "media": 456.92,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -713,6 +726,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 416.99
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 416.99
         }
       ],
       "alerta": false,
@@ -725,11 +742,11 @@
       "url": "https://webscraper.io/test-sites/e-commerce/static/product/32",
       "moeda": "USD",
       "preco_atual": 306.99,
-      "preco_anterior": 301.25,
-      "variacao_pct": 1.91,
+      "preco_anterior": 306.99,
+      "variacao_pct": 0.0,
       "minimo": 287.83,
       "maximo": 315.22,
-      "media": 304.61,
+      "media": 304.68,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -854,6 +871,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 306.99
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 306.99
         }
       ],
       "alerta": false,
@@ -866,11 +887,11 @@
       "url": "https://webscraper.io/test-sites/e-commerce/static/product/60",
       "moeda": "USD",
       "preco_atual": 295.99,
-      "preco_anterior": 294.01,
-      "variacao_pct": 0.67,
+      "preco_anterior": 295.99,
+      "variacao_pct": 0.0,
       "minimo": 273.07,
       "maximo": 295.99,
-      "media": 282.79,
+      "media": 283.2,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -995,6 +1016,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 295.99
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 295.99
         }
       ],
       "alerta": false,
@@ -1007,11 +1032,11 @@
       "url": "https://duxhumanhealth.com/produtos/creatina-monohidratada-pote-300g/",
       "moeda": "BRL",
       "preco_atual": 64.9,
-      "preco_anterior": 65.31,
-      "variacao_pct": -0.63,
+      "preco_anterior": 64.9,
+      "variacao_pct": 0.0,
       "minimo": 60.47,
       "maximo": 74.27,
-      "media": 63.59,
+      "media": 63.63,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1136,6 +1161,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 64.9
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 64.9
         }
       ],
       "alerta": false,
@@ -1148,11 +1177,11 @@
       "url": "https://www.darkness.com.br/creatina-pura-300g-darkness/p",
       "moeda": "BRL",
       "preco_atual": 52.97,
-      "preco_anterior": 51.84,
-      "variacao_pct": 2.18,
+      "preco_anterior": 52.97,
+      "variacao_pct": 0.0,
       "minimo": 50.14,
       "maximo": 64.05,
-      "media": 56.0,
+      "media": 55.9,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1277,6 +1306,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 52.97
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 52.97
         }
       ],
       "alerta": false,
@@ -1289,11 +1322,11 @@
       "url": "https://www.integralmedica.com.br/creatina-creapure-300g/p",
       "moeda": "BRL",
       "preco_atual": 160.96,
-      "preco_anterior": 163.99,
-      "variacao_pct": -1.85,
+      "preco_anterior": 160.96,
+      "variacao_pct": 0.0,
       "minimo": 140.32,
       "maximo": 163.99,
-      "media": 148.48,
+      "media": 148.87,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1418,6 +1451,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 160.96
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 160.96
         }
       ],
       "alerta": false,
@@ -1430,11 +1467,11 @@
       "url": "https://www.integralmedica.com.br/creatina-100-pura-150g-integralmedica/p",
       "moeda": "BRL",
       "preco_atual": 34.01,
-      "preco_anterior": 33.82,
-      "variacao_pct": 0.56,
+      "preco_anterior": 34.01,
+      "variacao_pct": 0.0,
       "minimo": 26.5,
       "maximo": 36.25,
-      "media": 31.44,
+      "media": 31.52,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1559,6 +1596,10 @@
         {
           "data": "2026-12-11T20:23:39+00:00",
           "preco": 34.01
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
+          "preco": 34.01
         }
       ],
       "alerta": false,
@@ -1571,11 +1612,11 @@
       "url": "https://duxhumanhealth.com/produtos/whey-protein-isolado-pote-900g/",
       "moeda": "BRL",
       "preco_atual": 560.9,
-      "preco_anterior": 557.48,
-      "variacao_pct": 0.61,
+      "preco_anterior": 560.9,
+      "variacao_pct": 0.0,
       "minimo": 487.16,
       "maximo": 578.65,
-      "media": 537.41,
+      "media": 538.14,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1699,6 +1740,10 @@
         },
         {
           "data": "2026-12-11T20:23:39+00:00",
+          "preco": 560.9
+        },
+        {
+          "data": "2026-12-11T21:02:14+00:00",
           "preco": 560.9
         }
       ],

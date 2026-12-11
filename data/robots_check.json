@@ -1,0 +1,66 @@
+{
+  "verificado_em": "2026-12-11T20:23:00+00:00",
+  "user_agent": "MonitorPrecosPortfolio/1.0 (projeto de estudo; scraping educacional)",
+  "resultados": [
+    {
+      "id": "livro-light-attic",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "permitido": true
+    },
+    {
+      "id": "livro-tipping-velvet",
+      "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+      "permitido": true
+    },
+    {
+      "id": "livro-soumission",
+      "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+      "permitido": true
+    },
+    {
+      "id": "livro-sharp-objects",
+      "url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html",
+      "permitido": true
+    },
+    {
+      "id": "ws-produto-31",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/product/31",
+      "permitido": true
+    },
+    {
+      "id": "ws-produto-32",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/product/32",
+      "permitido": true
+    },
+    {
+      "id": "ws-produto-60",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/product/60",
+      "permitido": true
+    },
+    {
+      "id": "dux-creatina-300g",
+      "url": "https://duxhumanhealth.com/produtos/creatina-monohidratada-pote-300g/",
+      "permitido": true
+    },
+    {
+      "id": "darkness-creatina-300g",
+      "url": "https://www.darkness.com.br/creatina-pura-300g-darkness/p",
+      "permitido": true
+    },
+    {
+      "id": "integral-creapure-300g",
+      "url": "https://www.integralmedica.com.br/creatina-creapure-300g/p",
+      "permitido": true
+    },
+    {
+      "id": "integral-creatina-150g",
+      "url": "https://www.integralmedica.com.br/creatina-100-pura-150g-integralmedica/p",
+      "permitido": true
+    },
+    {
+      "id": "dux-whey-isolado-900g",
+      "url": "https://duxhumanhealth.com/produtos/whey-protein-isolado-pote-900g/",
+      "permitido": true
+    }
+  ]
+}

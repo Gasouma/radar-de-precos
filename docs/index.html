@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de Preços — monitor da concorrência</title>
+<meta name="description" content="Painel que coleta preços da concorrência todo dia e avisa quando alguém baixa o preço.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <span class="marca-sinal" aria-hidden="true"></span>
+    <span class="marca-nome">Radar de Preços</span>
+    <span class="marca-tag">demo de portfólio</span>
+  </div>
+  <a class="cta" data-cta href="#contato">Quero este painel no meu negócio</a>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker">Monitor automático da concorrência</p>
+    <h1>Saiba quando a concorrência baixa o preço, antes dos seus clientes.</h1>
+    <p class="sub">Todo dia um robô visita as lojas, registra os preços e avisa no Telegram quando alguém faz promoção. Sem planilha, sem conferir site por site.</p>
+
+    <div class="ancora">
+      <div class="ancora-num" id="num-quedas">—</div>
+      <div class="ancora-txt" id="txt-quedas">reduções de preço detectadas</div>
+    </div>
+
+    <dl class="kpis">
+      <div><dt>Produtos monitorados</dt><dd id="k-produtos">—</dd></div>
+      <div><dt>Lojas</dt><dd id="k-lojas">—</dd></div>
+      <div><dt>Maior queda no período</dt><dd id="k-maior" class="queda">—</dd></div>
+      <div><dt>Última coleta</dt><dd id="k-coleta">—</dd></div>
+    </dl>
+
+    <p class="aviso" id="aviso-demo" hidden></p>
+  </section>
+
+  <section class="bloco" aria-labelledby="t-tabela">
+    <div class="bloco-cab">
+      <h2 id="t-tabela">Preços de hoje</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por loja" id="filtros"></div>
+    </div>
+    <div class="tabela-wrap">
+      <table class="tabela">
+        <thead>
+          <tr>
+            <th scope="col">Produto</th>
+            <th scope="col" class="num">Preço atual</th>
+            <th scope="col" class="num">Variação</th>
+            <th scope="col" class="num ocultar-m">Mín · Máx</th>
+            <th scope="col" class="ocultar-m">Tendência</th>
+          </tr>
+        </thead>
+        <tbody id="linhas"></tbody>
+      </table>
+    </div>
+    <p class="nota">Clique num produto para ver o histórico. Linhas destacadas = queda acima do limite de alerta.</p>
+  </section>
+
+  <section class="bloco" aria-labelledby="t-hist">
+    <div class="bloco-cab">
+      <h2 id="t-hist">Histórico</h2>
+      <p class="hist-nome" id="hist-nome"></p>
+    </div>
+    <div class="grafico" id="grafico" role="img" aria-label="Gráfico do histórico de preço"></div>
+    <dl class="hist-dados" id="hist-dados"></dl>
+  </section>
+
+  <section class="bloco como" aria-labelledby="t-como">
+    <h2 id="t-como">Como funciona</h2>
+    <ol class="passos">
+      <li><span class="passo-n">01</span><h3>Coleta diária</h3><p>Um script em Python visita cada página no horário agendado, respeitando as regras de acesso do site.</p></li>
+      <li><span class="passo-n">02</span><h3>Comparação</h3><p>O preço novo entra no histórico e é comparado com o anterior, a mínima e a média do período.</p></li>
+      <li><span class="passo-n">03</span><h3>Alerta</h3><p>Se a queda passar do limite que você definiu, chega uma mensagem no Telegram com o link do produto.</p></li>
+    </ol>
+    <p class="stack">Python · GitHub Actions · GitHub Pages · Telegram — custo de infraestrutura: R$ 0/mês.</p>
+  </section>
+
+  <section class="contato" id="contato">
+    <h2>Quer acompanhar os seus concorrentes assim?</h2>
+    <p>Adapto o painel às lojas e produtos do seu nicho, com alertas no Telegram, WhatsApp ou e-mail.</p>
+    <a class="cta cta-grande" data-cta href="#contato">Falar sobre o meu caso</a>
+  </section>
+</main>
+
+<footer class="rodape">
+  <span id="rodape-txt">Radar de Preços — projeto de demonstração.</span>
+  <a href="https://github.com/" id="link-repo">Código no GitHub</a>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

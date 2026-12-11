@@ -1,0 +1,27 @@
+name: Testar alerta no Telegram
+
+# Rodar manualmente (Actions > Testar alerta no Telegram > Run workflow)
+# para confirmar que os secrets do Telegram estão certos.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enviar mensagem de teste
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Secrets TELEGRAM_BOT_TOKEN e/ou TELEGRAM_CHAT_ID não cadastrados."
+            exit 1
+          fi
+          resposta=$(curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=Radar de Preços: alertas configurados. Você vai receber uma mensagem aqui quando um preço cair acima do limite.")
+          echo "$resposta" | grep -q '"ok":true' && echo "Mensagem enviada." || { echo "Falhou: $(echo "$resposta" | grep -o '"description":"[^"]*"')"; exit 1; }

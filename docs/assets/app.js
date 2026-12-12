@@ -1,8 +1,8 @@
 // Radar de Preços — lê docs/data/precos.json (gerado pelo coletor) e monta o painel.
-// Ajuste o CONTATO antes de publicar.
+// Dados de contato do CTA.
 const CONTATO = {
-  whatsapp: "",   // ex.: "5511999999999" (só números, com DDI e DDD)
-  email: "",      // ex.: "voce@exemplo.com"
+  whatsapp: "5527999941688",
+  email: "sgabrielm2001@hotmail.com",
   repositorio: "https://github.com/Gasouma/radar-de-precos"
 };
 

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T12:58:52+00:00",
+  "gerado_em": "2026-12-14T13:37:41+00:00",
   "simulado": true,
   "historico_simulado_ate": "2026-12-10T12:00:00+00:00",
   "resumo": {
@@ -21,7 +21,7 @@
       "variacao_pct": 0.0,
       "minimo": 43.85,
       "maximo": 51.77,
-      "media": 46.73,
+      "media": 46.88,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -157,6 +157,10 @@
         },
         {
           "data": "2026-12-13T12:58:52+00:00",
+          "preco": 51.77
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
           "preco": 51.77
         }
       ],
@@ -311,6 +315,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 53.74
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 53.74
         }
       ],
       "alerta": false,
@@ -327,7 +335,7 @@
       "variacao_pct": 0.0,
       "minimo": 45.18,
       "maximo": 50.25,
-      "media": 47.68,
+      "media": 47.75,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -464,6 +472,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 50.1
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 50.1
         }
       ],
       "alerta": false,
@@ -480,7 +492,7 @@
       "variacao_pct": 0.0,
       "minimo": 47.52,
       "maximo": 56.92,
-      "media": 54.23,
+      "media": 54.04,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -617,6 +629,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 47.82
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 47.82
         }
       ],
       "alerta": false,
@@ -633,7 +649,7 @@
       "variacao_pct": 0.0,
       "minimo": 374.3,
       "maximo": 535.16,
-      "media": 454.57,
+      "media": 453.5,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -770,6 +786,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 416.99
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 416.99
         }
       ],
       "alerta": false,
@@ -786,7 +806,7 @@
       "variacao_pct": 0.0,
       "minimo": 287.83,
       "maximo": 315.22,
-      "media": 304.82,
+      "media": 304.88,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -923,6 +943,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 306.99
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 306.99
         }
       ],
       "alerta": false,
@@ -939,7 +963,7 @@
       "variacao_pct": 0.0,
       "minimo": 273.07,
       "maximo": 295.99,
-      "media": 283.95,
+      "media": 284.3,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1076,6 +1100,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 295.99
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 295.99
         }
       ],
       "alerta": false,
@@ -1092,7 +1120,7 @@
       "variacao_pct": 0.0,
       "minimo": 60.47,
       "maximo": 74.27,
-      "media": 63.7,
+      "media": 63.74,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1229,6 +1257,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 64.9
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 64.9
         }
       ],
       "alerta": false,
@@ -1241,11 +1273,11 @@
       "url": "https://www.darkness.com.br/creatina-pura-300g-darkness/p",
       "moeda": "BRL",
       "preco_atual": 55.91,
-      "preco_anterior": 50.03,
-      "variacao_pct": 11.75,
+      "preco_anterior": 55.91,
+      "variacao_pct": 0.0,
       "minimo": 50.03,
       "maximo": 64.05,
-      "media": 55.73,
+      "media": 55.74,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1382,6 +1414,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 55.91
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 55.91
         }
       ],
       "alerta": false,
@@ -1394,11 +1430,11 @@
       "url": "https://www.integralmedica.com.br/creatina-creapure-300g/p",
       "moeda": "BRL",
       "preco_atual": 169.9,
-      "preco_anterior": 152.02,
-      "variacao_pct": 11.76,
+      "preco_anterior": 169.9,
+      "variacao_pct": 0.0,
       "minimo": 140.32,
       "maximo": 169.9,
-      "media": 149.58,
+      "media": 150.16,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1535,6 +1571,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 169.9
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 169.9
         }
       ],
       "alerta": false,
@@ -1547,11 +1587,11 @@
       "url": "https://www.integralmedica.com.br/creatina-100-pura-150g-integralmedica/p",
       "moeda": "BRL",
       "preco_atual": 35.9,
-      "preco_anterior": 32.12,
-      "variacao_pct": 11.77,
+      "preco_anterior": 35.9,
+      "variacao_pct": 0.0,
       "minimo": 26.5,
       "maximo": 36.25,
-      "media": 31.67,
+      "media": 31.79,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1688,6 +1728,10 @@
         {
           "data": "2026-12-13T12:58:52+00:00",
           "preco": 35.9
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
+          "preco": 35.9
         }
       ],
       "alerta": false,
@@ -1704,7 +1748,7 @@
       "variacao_pct": 0.0,
       "minimo": 487.16,
       "maximo": 578.65,
-      "media": 539.48,
+      "media": 540.09,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1840,6 +1884,10 @@
         },
         {
           "data": "2026-12-13T12:58:52+00:00",
+          "preco": 560.9
+        },
+        {
+          "data": "2026-12-14T13:37:41+00:00",
           "preco": 560.9
         }
       ],

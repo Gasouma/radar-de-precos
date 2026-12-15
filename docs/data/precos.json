@@ -1,13 +1,15 @@
 {
-  "gerado_em": "2026-12-14T13:37:41+00:00",
+  "gerado_em": "2026-12-15T13:19:49+00:00",
   "simulado": true,
   "historico_simulado_ate": "2026-12-10T12:00:00+00:00",
   "resumo": {
     "total_produtos": 12,
-    "quedas_no_dia": 0,
-    "maior_queda_pct": 0.0,
-    "economia_potencial": 0,
-    "economia_potencial_por_moeda": {}
+    "quedas_no_dia": 2,
+    "maior_queda_pct": 15.41,
+    "economia_potencial": 48.0,
+    "economia_potencial_por_moeda": {
+      "BRL": 48.0
+    }
   },
   "produtos": [
     {
@@ -21,7 +23,7 @@
       "variacao_pct": 0.0,
       "minimo": 43.85,
       "maximo": 51.77,
-      "media": 46.88,
+      "media": 47.01,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -162,6 +164,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 51.77
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 51.77
         }
       ],
       "alerta": false,
@@ -178,7 +184,7 @@
       "variacao_pct": 0.0,
       "minimo": 49.93,
       "maximo": 57.67,
-      "media": 53.65,
+      "media": 53.66,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -319,6 +325,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 53.74
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 53.74
         }
       ],
       "alerta": false,
@@ -335,7 +345,7 @@
       "variacao_pct": 0.0,
       "minimo": 45.18,
       "maximo": 50.25,
-      "media": 47.75,
+      "media": 47.81,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -476,6 +486,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 50.1
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 50.1
         }
       ],
       "alerta": false,
@@ -492,7 +506,7 @@
       "variacao_pct": 0.0,
       "minimo": 47.52,
       "maximo": 56.92,
-      "media": 54.04,
+      "media": 53.87,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -633,6 +647,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 47.82
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 47.82
         }
       ],
       "alerta": false,
@@ -649,7 +667,7 @@
       "variacao_pct": 0.0,
       "minimo": 374.3,
       "maximo": 535.16,
-      "media": 453.5,
+      "media": 452.48,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -790,6 +808,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 416.99
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 416.99
         }
       ],
       "alerta": false,
@@ -806,7 +828,7 @@
       "variacao_pct": 0.0,
       "minimo": 287.83,
       "maximo": 315.22,
-      "media": 304.88,
+      "media": 304.94,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -947,6 +969,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 306.99
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 306.99
         }
       ],
       "alerta": false,
@@ -963,7 +989,7 @@
       "variacao_pct": 0.0,
       "minimo": 273.07,
       "maximo": 295.99,
-      "media": 284.3,
+      "media": 284.62,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1104,6 +1130,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 295.99
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 295.99
         }
       ],
       "alerta": false,
@@ -1115,12 +1145,12 @@
       "loja": "Dux Nutrition",
       "url": "https://duxhumanhealth.com/produtos/creatina-monohidratada-pote-300g/",
       "moeda": "BRL",
-      "preco_atual": 64.9,
+      "preco_atual": 54.9,
       "preco_anterior": 64.9,
-      "variacao_pct": 0.0,
-      "minimo": 60.47,
+      "variacao_pct": -15.41,
+      "minimo": 54.9,
       "maximo": 74.27,
-      "media": 63.74,
+      "media": 63.49,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1261,9 +1291,13 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 64.9
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 54.9
         }
       ],
-      "alerta": false,
+      "alerta": true,
       "simulado": true
     },
     {
@@ -1418,6 +1452,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 55.91
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 55.91
         }
       ],
       "alerta": false,
@@ -1434,7 +1472,7 @@
       "variacao_pct": 0.0,
       "minimo": 140.32,
       "maximo": 169.9,
-      "media": 150.16,
+      "media": 150.71,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1575,6 +1613,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 169.9
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 169.9
         }
       ],
       "alerta": false,
@@ -1591,7 +1633,7 @@
       "variacao_pct": 0.0,
       "minimo": 26.5,
       "maximo": 36.25,
-      "media": 31.79,
+      "media": 31.9,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1732,6 +1774,10 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 35.9
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 35.9
         }
       ],
       "alerta": false,
@@ -1743,12 +1789,12 @@
       "loja": "Dux Nutrition",
       "url": "https://duxhumanhealth.com/produtos/whey-protein-isolado-pote-900g/",
       "moeda": "BRL",
-      "preco_atual": 560.9,
+      "preco_atual": 522.9,
       "preco_anterior": 560.9,
-      "variacao_pct": 0.0,
+      "variacao_pct": -6.77,
       "minimo": 487.16,
       "maximo": 578.65,
-      "media": 540.09,
+      "media": 539.61,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1889,9 +1935,13 @@
         {
           "data": "2026-12-14T13:37:41+00:00",
           "preco": 560.9
+        },
+        {
+          "data": "2026-12-15T13:19:49+00:00",
+          "preco": 522.9
         }
       ],
-      "alerta": false,
+      "alerta": true,
       "simulado": true
     }
   ]

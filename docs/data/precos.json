@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T12:41:08+00:00",
+  "gerado_em": "2026-12-24T12:41:21+00:00",
   "simulado": true,
   "historico_simulado_ate": "2026-12-10T12:00:00+00:00",
   "resumo": {
@@ -21,7 +21,7 @@
       "variacao_pct": 0.0,
       "minimo": 43.85,
       "maximo": 51.77,
-      "media": 47.88,
+      "media": 47.97,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -197,6 +197,10 @@
         },
         {
           "data": "2026-12-23T12:41:08+00:00",
+          "preco": 51.77
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
           "preco": 51.77
         }
       ],
@@ -391,6 +395,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 53.74
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 53.74
         }
       ],
       "alerta": false,
@@ -407,7 +415,7 @@
       "variacao_pct": 0.0,
       "minimo": 45.18,
       "maximo": 50.25,
-      "media": 48.23,
+      "media": 48.27,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -584,6 +592,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 50.1
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 50.1
         }
       ],
       "alerta": false,
@@ -600,7 +612,7 @@
       "variacao_pct": 0.0,
       "minimo": 47.52,
       "maximo": 56.92,
-      "media": 52.77,
+      "media": 52.66,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -777,6 +789,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 47.82
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 47.82
         }
       ],
       "alerta": false,
@@ -793,7 +809,7 @@
       "variacao_pct": 0.0,
       "minimo": 374.3,
       "maximo": 535.16,
-      "media": 446.03,
+      "media": 445.38,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -970,6 +986,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 416.99
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 416.99
         }
       ],
       "alerta": false,
@@ -986,7 +1006,7 @@
       "variacao_pct": 0.0,
       "minimo": 287.83,
       "maximo": 315.22,
-      "media": 305.31,
+      "media": 305.35,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1163,6 +1183,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 306.99
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 306.99
         }
       ],
       "alerta": false,
@@ -1179,7 +1203,7 @@
       "variacao_pct": 0.0,
       "minimo": 273.07,
       "maximo": 295.99,
-      "media": 286.69,
+      "media": 286.89,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1356,6 +1380,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 295.99
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 295.99
         }
       ],
       "alerta": false,
@@ -1368,11 +1396,11 @@
       "url": "https://duxhumanhealth.com/produtos/creatina-monohidratada-pote-300g/",
       "moeda": "BRL",
       "preco_atual": 64.9,
-      "preco_anterior": 54.9,
-      "variacao_pct": 18.21,
+      "preco_anterior": 64.9,
+      "variacao_pct": 0.0,
       "minimo": 54.9,
       "maximo": 74.27,
-      "media": 62.16,
+      "media": 62.22,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1549,6 +1577,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 64.9
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 64.9
         }
       ],
       "alerta": false,
@@ -1565,7 +1597,7 @@
       "variacao_pct": 0.0,
       "minimo": 37.8,
       "maximo": 64.05,
-      "media": 53.45,
+      "media": 53.14,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1742,6 +1774,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 39.9
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 39.9
         }
       ],
       "alerta": false,
@@ -1758,7 +1794,7 @@
       "variacao_pct": 0.0,
       "minimo": 140.32,
       "maximo": 169.9,
-      "media": 153.59,
+      "media": 153.95,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1935,6 +1971,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 169.9
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 169.9
         }
       ],
       "alerta": false,
@@ -1951,7 +1991,7 @@
       "variacao_pct": 0.0,
       "minimo": 26.5,
       "maximo": 36.25,
-      "media": 32.5,
+      "media": 32.58,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -2128,6 +2168,10 @@
         {
           "data": "2026-12-23T12:41:08+00:00",
           "preco": 35.9
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
+          "preco": 35.9
         }
       ],
       "alerta": false,
@@ -2140,11 +2184,11 @@
       "url": "https://duxhumanhealth.com/produtos/whey-protein-isolado-pote-900g/",
       "moeda": "BRL",
       "preco_atual": 560.9,
-      "preco_anterior": 522.9,
-      "variacao_pct": 7.27,
+      "preco_anterior": 560.9,
+      "variacao_pct": 0.0,
       "minimo": 487.16,
       "maximo": 578.65,
-      "media": 537.44,
+      "media": 537.96,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -2320,6 +2364,10 @@
         },
         {
           "data": "2026-12-23T12:41:08+00:00",
+          "preco": 560.9
+        },
+        {
+          "data": "2026-12-24T12:41:21+00:00",
           "preco": 560.9
         }
       ],

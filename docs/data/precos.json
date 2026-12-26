@@ -1,13 +1,15 @@
 {
-  "gerado_em": "2026-12-25T12:33:13+00:00",
+  "gerado_em": "2026-12-26T12:31:41+00:00",
   "simulado": true,
   "historico_simulado_ate": "2026-12-10T12:00:00+00:00",
   "resumo": {
     "total_produtos": 12,
-    "quedas_no_dia": 0,
-    "maior_queda_pct": 0.0,
-    "economia_potencial": 0,
-    "economia_potencial_por_moeda": {}
+    "quedas_no_dia": 3,
+    "maior_queda_pct": 5.26,
+    "economia_potencial": 12.93,
+    "economia_potencial_por_moeda": {
+      "BRL": 12.93
+    }
   },
   "produtos": [
     {
@@ -21,7 +23,7 @@
       "variacao_pct": 0.0,
       "minimo": 43.85,
       "maximo": 51.77,
-      "media": 48.05,
+      "media": 48.13,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -205,6 +207,10 @@
         },
         {
           "data": "2026-12-25T12:33:13+00:00",
+          "preco": 51.77
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
           "preco": 51.77
         }
       ],
@@ -407,6 +413,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 53.74
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 53.74
         }
       ],
       "alerta": false,
@@ -423,7 +433,7 @@
       "variacao_pct": 0.0,
       "minimo": 45.18,
       "maximo": 50.25,
-      "media": 48.31,
+      "media": 48.35,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -608,6 +618,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 50.1
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 50.1
         }
       ],
       "alerta": false,
@@ -624,7 +638,7 @@
       "variacao_pct": 0.0,
       "minimo": 47.52,
       "maximo": 56.92,
-      "media": 52.55,
+      "media": 52.45,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -809,6 +823,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 47.82
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 47.82
         }
       ],
       "alerta": false,
@@ -825,7 +843,7 @@
       "variacao_pct": 0.0,
       "minimo": 374.3,
       "maximo": 535.16,
-      "media": 444.77,
+      "media": 444.17,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1010,6 +1028,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 416.99
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 416.99
         }
       ],
       "alerta": false,
@@ -1026,7 +1048,7 @@
       "variacao_pct": 0.0,
       "minimo": 287.83,
       "maximo": 315.22,
-      "media": 305.39,
+      "media": 305.42,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1211,6 +1233,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 306.99
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 306.99
         }
       ],
       "alerta": false,
@@ -1227,7 +1253,7 @@
       "variacao_pct": 0.0,
       "minimo": 273.07,
       "maximo": 295.99,
-      "media": 287.09,
+      "media": 287.28,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1412,6 +1438,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 295.99
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 295.99
         }
       ],
       "alerta": false,
@@ -1428,7 +1458,7 @@
       "variacao_pct": 0.0,
       "minimo": 54.9,
       "maximo": 74.27,
-      "media": 62.27,
+      "media": 62.33,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1613,6 +1643,10 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 64.9
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 64.9
         }
       ],
       "alerta": false,
@@ -1624,12 +1658,12 @@
       "loja": "Darkness",
       "url": "https://www.darkness.com.br/creatina-pura-300g-darkness/p",
       "moeda": "BRL",
-      "preco_atual": 39.9,
+      "preco_atual": 37.8,
       "preco_anterior": 39.9,
-      "variacao_pct": 0.0,
+      "variacao_pct": -5.26,
       "minimo": 37.8,
       "maximo": 64.05,
-      "media": 52.86,
+      "media": 52.54,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -1814,9 +1848,13 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 39.9
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 37.8
         }
       ],
-      "alerta": false,
+      "alerta": true,
       "simulado": true
     },
     {
@@ -1825,12 +1863,12 @@
       "loja": "Integralmedica",
       "url": "https://www.integralmedica.com.br/creatina-creapure-300g/p",
       "moeda": "BRL",
-      "preco_atual": 169.9,
+      "preco_atual": 160.96,
       "preco_anterior": 169.9,
-      "variacao_pct": 0.0,
+      "variacao_pct": -5.26,
       "minimo": 140.32,
       "maximo": 169.9,
-      "media": 154.3,
+      "media": 154.44,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -2015,9 +2053,13 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 169.9
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 160.96
         }
       ],
-      "alerta": false,
+      "alerta": true,
       "simulado": true
     },
     {
@@ -2026,12 +2068,12 @@
       "loja": "Integralmedica",
       "url": "https://www.integralmedica.com.br/creatina-100-pura-150g-integralmedica/p",
       "moeda": "BRL",
-      "preco_atual": 35.9,
+      "preco_atual": 34.01,
       "preco_anterior": 35.9,
-      "variacao_pct": 0.0,
+      "variacao_pct": -5.26,
       "minimo": 26.5,
       "maximo": 36.25,
-      "media": 32.65,
+      "media": 32.68,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -2216,9 +2258,13 @@
         {
           "data": "2026-12-25T12:33:13+00:00",
           "preco": 35.9
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
+          "preco": 34.01
         }
       ],
-      "alerta": false,
+      "alerta": true,
       "simulado": true
     },
     {
@@ -2232,7 +2278,7 @@
       "variacao_pct": 0.0,
       "minimo": 487.16,
       "maximo": 578.65,
-      "media": 538.46,
+      "media": 538.94,
       "historico": [
         {
           "data": "2026-11-11T12:00:00+00:00",
@@ -2416,6 +2462,10 @@
         },
         {
           "data": "2026-12-25T12:33:13+00:00",
+          "preco": 560.9
+        },
+        {
+          "data": "2026-12-26T12:31:41+00:00",
           "preco": 560.9
         }
       ],
